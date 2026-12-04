@@ -93,21 +93,24 @@ public class Calendario
 		} else if (mese.equals("febbraio") && giorno > 28)
 		{
 			System.out.println("Valore inserito incorretto");
+			
+			
+			} else if (mese.equals("aprile") && giorno > 30)
+			{
+				System.out.println("Valore inserito incorretto");
+				
+			} else if (mese.equals("giugno") && giorno > 30)
+			{
+				System.out.println("Valore inserito incorretto");
+			} else if (mese.equals("settembre") && giorno > 30)
+			{
+				System.out.println("Valore inserito incorretto");
+				
+				
 		} else if (mese.equals("aprile") || mese.equals("maggio") || mese.equals("giugno") || mese.equals("luglio") || mese.equals("agosto") || mese.equals("settembre"))
 		{
 			System.out.println("Corso non presente");
-			
-			
-		} else if (mese.equals("aprile") && giorno > 30)
-		{
-			System.out.println("Valore inserito incorretto");
-			
-		} else if (mese.equals("giugno") && giorno > 30)
-		{
-			System.out.println("Valore inserito incorretto");
-		} else if (mese.equals("settembre") && giorno > 30)
-		{
-			System.out.println("Valore inserito incorretto");
+	
 		} else 
 		{
 			System.out.println("Valore inserito incorretto");

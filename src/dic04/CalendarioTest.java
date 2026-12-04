@@ -6,8 +6,8 @@ public class CalendarioTest {
 	{
 		Calendario meseMateria = new Calendario();
 		
-		meseMateria.mese = "novembre";
-		meseMateria.giorno = 1;
+		meseMateria.mese = "aprile";
+		meseMateria.giorno = 30;
 		meseMateria.stampaGiorno();
 		
 	}
